@@ -144,6 +144,7 @@
     "overrides": {
       "@modelcontextprotocol/client": "2.3.0",
       "@modelcontextprotocol/core": "2.3.0",
+      "cross-spawn": "7.1.0",
       "fast-uri": "3.1.9",
       "fflate": "0.8.3",
       "minimatch": "11.0.1"
